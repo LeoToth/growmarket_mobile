@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GrowMarket (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "deviceId": "chrome",
+      "args": ["--web-port", "8080"]
+    }
+  ]
+}
