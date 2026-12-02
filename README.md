@@ -34,12 +34,12 @@ Não usamos a API oficial do Instagram: ela exige conta profissional, aprovaçã
 
 ## Como rodar
 
-Com o Flutter instalado, abra a pasta do projeto no VS Code e rode no terminal:
+Com o Flutter instalado:
 
-```bash
-flutter pub get
-flutter run -d chrome --web-port 8080
-```
+1. Baixe o ZIP do GitHub e extraia.
+2. O ZIP cria uma pasta dentro de outra (`growmarket_mobile-main` dentro de `growmarket_mobile-main`). Abra no VS Code **a pasta de dentro**, a que mostra `lib`, `web`, `android` e `pubspec.yaml`.
+3. No terminal do VS Code, rode `flutter pub get`.
+4. Aperte **F5** (ou rode `flutter run -d chrome --web-port 8080`). Se der erro na primeira vez, rode de novo.
 
 Login de demonstração: `admin@lojinhadavits.com` / `admin123`
 
