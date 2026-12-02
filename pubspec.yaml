@@ -1,0 +1,32 @@
+name: growmarket_app
+description: GrowMarket Mobile - gestão de estoque e vendas da Lojinha da Vits (Projeto Semestral - Programação para Dispositivos Móveis, USCS).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any # a versão é fixada pelo flutter_localizations
+  http: ^1.2.2
+  crypto: ^3.0.5
+  path: ^1.9.0
+  sqflite: ^2.3.3
+  sqflite_common_ffi_web: ^1.1.0
+  qr_flutter: ^4.1.0
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/growmarket.db
