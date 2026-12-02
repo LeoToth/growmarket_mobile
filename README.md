@@ -48,7 +48,7 @@ Para Android, use `flutter run` e escolha o aparelho ou emulador.
 ## Organização do código
 
 ```
-assets/growmarket.db   banco do sistema web (dados fictícios)
+assets/growmarket.db   banco do sistema web
 lib/core/              formatação e tema
 lib/data/              banco, modelos e regras de negócio
 lib/services/          APIs, frete, Pix e contatos
